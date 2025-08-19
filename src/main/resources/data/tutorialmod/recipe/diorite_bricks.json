@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "DD",
+    "DD"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:diorite"
+    }
+  },
+  "result": {
+    "count": 4,
+    "id": "tutorialmod:diorite_bricks"
+  }
+}

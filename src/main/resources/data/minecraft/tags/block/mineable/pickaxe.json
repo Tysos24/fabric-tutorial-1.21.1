@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "tutorialmod:pink_garnet_block",
+    "tutorialmod:raw_pink_garnet_block",
+    "tutorialmod:pink_garnet_ore",
+    "tutorialmod:pink_garnet_deepslate_ore",
+
+    "tutorialmod:granite_bricks",
+    "tutorialmod:smooth_granite",
+    "tutorialmod:polished_stone",
+    "tutorialmod:diorite_bricks",
+    "tutorialmod:smooth_diorite"
+  ]
+}

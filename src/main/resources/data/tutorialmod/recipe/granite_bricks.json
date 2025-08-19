@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "GG",
+    "GG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:granite"
+    }
+  },
+  "result": {
+    "count": 4,
+    "id": "tutorialmod:granite_bricks"
+  }
+}
