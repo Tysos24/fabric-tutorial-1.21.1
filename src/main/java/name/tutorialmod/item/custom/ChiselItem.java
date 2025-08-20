@@ -13,7 +13,6 @@ import net.minecraft.sound.SoundEvents;
 import net.minecraft.util.ActionResult;
 import net.minecraft.world.World;
 
-import javax.swing.*;
 import java.util.Map;
 
 public class ChiselItem extends Item {
